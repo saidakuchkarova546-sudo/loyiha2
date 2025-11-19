@@ -1,0 +1,37 @@
+h1{
+    text-align: center;background-color: rgb(111, 111, 230); 
+    border: 2px solid red;
+    border-radius: 25px;
+}
+span{
+    background-color: yellow;
+}
+p span{
+    color: red;
+}
+.katta .rasmlar img{
+    width:600px ; 
+}
+table{
+    width: 500px;
+    border: 1px solid gray
+}
+th, td{
+    border: 1px solid gray
+}
+.qora{
+    background-color: black;
+    color: white;
+}
+.yashil{
+    background-color: green;
+    color: white;
+}
+.qizil{
+    background-color: red;
+    color: white;
+}
+.kok{
+    background-color: blue;
+    color: white;
+}
